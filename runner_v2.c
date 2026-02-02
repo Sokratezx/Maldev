@@ -27,12 +27,7 @@ int main(void) {
 	HINTERNET hHttpRequest;
 	DWORD dwSize;
 	BOOL bResults;
-	DWORD dwStatus;
-	DWORD dwStatusSize;
 	DWORD dwDownloaded = 0;
-	LPSTR pszOutBuffer;
-	unsigned char* PEbuffer;
-	size_t PEbuffer_len;
 
 	// Init HTTP
 
